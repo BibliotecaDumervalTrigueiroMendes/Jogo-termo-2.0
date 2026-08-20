@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Termo da Biblioteca - Fundação Casa de José Américo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+    <header class="topo">
+        <div class="marca">
+            <img src="logo.jpeg" alt="Logo Fundação Casa de José Américo - Biblioteca Durmeval Trigueiro Mendes" class="logo">
+            <div class="titulo-site">
+                <span>APRENDA JOGANDO - TERMO</span>
+                <small>Fundação Casa de José Américo</small>
+            </div>
+        </div>
+
+        <button class="botao-menu" id="botaoMenu" aria-label="Abrir menu de temas">
+            ☰
+        </button>
+    </header>
+
+
+    <!-- =========================
+         MENU LATERAL DE CATEGORIAS
+    ========================== -->
+    <aside class="menu-categorias" id="menuCategorias">
+        <div class="menu-titulo">
+            <h2>Escolha o Tema</h2>
+            <button id="fecharMenu" aria-label="Fechar menu">×</button>
+        </div>
+
+        <button class="categoria ativa" data-categoria="biblioteca">
+            📚 Biblioteca Durmeval
+        </button>
+
+        <button class="categoria" data-categoria="jose">
+            ✍️ José Américo de Almeida
+        </button>
+
+        <div class="separador"></div>
+
+        <div class="informacao-menu">
+            <strong>Como Jogar?</strong>
+            <p>1. Leia a pergunta atentamente e descubra o termo correto.</p>
+            <p>2. As cores indicam se as letras pertencem à palavra:</p>
+            <p>🟩 <strong>Verde:</strong> Letra correta na posição certa.</p>
+            <p>🟨 <strong>Amarelo:</strong> Letra existe na palavra, mas em outra posição.</p>
+            <p>⬛ <strong>Cinza:</strong> Letra não faz parte do termo.</p>
+            <p>3. Você tem até 6 tentativas e pode utilizar 2 dicas por partida.</p>
+        </div>
+        <div class="separador"></div>
+
+        <button class="categoria" id="botaoCreditos">
+        👥 Créditos
+        </button>
+
+<!-- Adicione o modal de Créditos antes do fechamento do </body> -->
+<!-- Modal de Instruções e Créditos -->
+<div id="modalCreditos" class="resultado">
+    <div class="resultado-caixa modal-creditos-caixa">
+        <button id="fecharCreditos" class="fechar-resultado">✕</button>
+        <div class="resultado-icone">📚</div>
+        <h2>TUTORIAL & CRÉDITOS</h2>
+        
+        <div class="creditos-conteudo">
+            
+            <!-- SEÇÃO 1: TUTORIAL DO JOGO -->
+            <section class="secao-modal">
+                <h3>🎮 O que é o Tetra?</h3>
+                <p>O Tetra da Fundação Casa de José Américo é um jogo educativo desenvolvido para testar e ampliar os conhecimentos dos jogadores sobre a Fundação Casa de José Américo, a Biblioteca Durmeval Trigueiro e a vida e obra de José Américo de Almeida.</p>
+                <p>Durante a partida, o jogador deverá responder perguntas e utilizar seus conhecimentos para avançar no jogo.</p>
+            </section>
+
+            <section class="secao-modal">
+                <h3>🎯 Objetivo do jogo</h3>
+                <p>O objetivo é responder corretamente ao maior número possível de perguntas relacionadas à Fundação e à Biblioteca.</p>
+                <p>As perguntas abordam assuntos como:</p>
+                <ul>
+                    <li>📚 Biblioteca Durmeval Trigueiro</li>
+                    <li>👤 José Américo de Almeida</li>
+                    <li>🏛️ Fundação Casa de José Américo</li>
+                    <li>📖 Livros e acervo da biblioteca</li>
+                    <li>📝 Vida e obra de José Américo</li>
+                    <li>🗂️ História e patrimônio da Fundação</li>
+                    <li>🏠 Casa de José Américo</li>
+                    <li>🎓 Educação e cultura</li>
+                </ul>
+            </section>
+
+            <section class="secao-modal">
+                <h3>🧩 Como funciona?</h3>
+                <p>Ao iniciar uma partida, uma pergunta será apresentada ao jogador. Digite seu palpite de palavra e envie para testar suas tentativas.</p>
+            </section>
+
+            <section class="secao-modal">
+                <h3>📚 Categorias de perguntas</h3>
+                <ul>
+                    <li><strong>🏛️ Fundação:</strong> História e atividades da Fundação Casa de José Américo.</li>
+                    <li><strong>📖 Biblioteca:</strong> Sobre a Biblioteca Durmeval Trigueiro, seu acervo e importância.</li>
+                    <li><strong>👤 José Américo:</strong> Vida, trajetória e produção do autor.</li>
+                    <li><strong>📚 Obras:</strong> Livros e produções de José Américo.</li>
+                    <li><strong>🗃️ Acervo:</strong> Materiais preservados pela Fundação e pela biblioteca.</li>
+                </ul>
+            </section>
+
+            <section class="secao-modal">
+                <h3>💡 Dicas</h3>
+                <p>O jogo oferece até duas dicas por partida. Utilizar uma dica reduz a sua pontuação (-20 pontos), exigindo estratégia na escolha!</p>
+            </section>
+
+            <div class="divisor-modal"></div>
+
+            <!-- SEÇÃO 2: CRÉDITOS DA EQUIPE -->
+            <section class="secao-modal">
+                <h3>👥 CRÉDITOS</h3>
+                <p>O Tetra da Fundação Casa de José Américo foi desenvolvido como parte do <strong>Projeto Primeira Chance</strong>, reunindo uma equipe responsável pelo desenvolvimento tecnológico e pela pesquisa das informações utilizadas no jogo.</p>
+            </section>
+
+            <section class="secao-modal">
+                <h3>💻 Desenvolvedores</h3>
+                <p class="subtitulo-projeto">Projeto Primeira Chance</p>
+                
+                <div class="membro-equipe">
+                    <strong>Miguel Gomes Fernandes</strong>
+                    <p>Responsável pelo desenvolvimento e programação do jogo, contribuindo para a construção da estrutura, funcionalidades e experiência de interação do Tetra.</p>
+                </div>
+
+                <div class="membro-equipe">
+                    <strong>Samuel Lucas Medeiros Serrano Araújo</strong>
+                    <p>Responsável pelo desenvolvimento e implementação do jogo, contribuindo para suas funcionalidades, interface e aprimoramentos técnicos.</p>
+                </div>
+            </section>
+
+            <section class="secao-modal">
+                <h3>🔎 Pesquisadores</h3>
+                <p class="subtitulo-projeto">Projeto Primeira Chance</p>
+                
+                <div class="membro-equipe">
+                    <strong>Gabriel Bruno Costa De Lima</strong>
+                    <p>Responsável pelas pesquisas e pelo levantamento de informações utilizadas na elaboração das perguntas relacionadas à Fundação Casa de José Américo, José Américo de Almeida e seu patrimônio histórico e cultural.</p>
+                </div>
+
+                <div class="membro-equipe">
+                    <strong>Ana Lívia Ramalho Da Costa</strong>
+                    <p>Responsável pelas pesquisas e organização das informações utilizadas no jogo, contribuindo especialmente para o conteúdo relacionado à Biblioteca Durmeval Trigueiro e à Fundação Casa de José Américo.</p>
+                </div>
+            </section>
+
+            <section class="secao-modal">
+                <h3>🏛️ Projeto Primeira Chance</h3>
+                <p>O Projeto Primeira Chance é responsável pela equipe envolvida no desenvolvimento e na pesquisa do Tetra, unindo tecnologia, educação, cultura e conhecimento para criar uma experiência interativa sobre a história e o patrimônio da Fundação Casa de José Américo.</p>
+            </section>
+
+            <div class="mensagem-final">
+                <p>🎮 <strong>Aprenda brincando!</strong></p>
+                <p>Conheça a Fundação. Conheça a Biblioteca. Conheça José Américo.</p>
+                <p>E teste seus conhecimentos!</p>
+                <p><strong>Boa partida! 📚🏛️</strong></p>
+            </div>
+
+        </div>
+
+        <button id="okCreditos" class="botao-resultado">Entendido!</button>
+    </div>
+</div>
+    </aside>
+
+
+    <!-- =========================
+         CONTEÚDO PRINCIPAL
+    ========================== -->
+    <main class="jogo">
+
+        <!-- INTRODUÇÃO -->
+        <section class="introducao">
+            <span class="etiqueta" id="etiquetaCategoria">BIBLIOTECA</span>
+            <h1>Descubra a palavra!</h1>
+            <p id="descricaoCategoria">
+                Teste seus conhecimentos sobre a Biblioteca da Fundação Casa de José Américo.
+            </p>
+        </section>
+
+
+        <!-- PERGUNTA -->
+        <section class="pergunta-container">
+            <div class="numero-pergunta">
+                PERGUNTA <span id="numeroPergunta">1</span>
+            </div>
+            <div class="pergunta" id="pergunta">
+                Carregando pergunta...
+            </div>
+        </section>
+
+
+        <!-- PLACAR DE STATUS -->
+        <section class="informacao-jogo">
+            <div class="status-card destaque-pontos">
+                <span>PONTOS DA RODADA</span>
+                <strong id="pontuacao">50</strong>
+            </div>
+
+            <div class="status-card">
+                <span>TENTATIVAS</span>
+                <strong><span id="tentativas">0</span>/6</strong>
+            </div>
+
+            <div class="status-card">
+                <span>SEQUÊNCIA</span>
+                <strong>🔥 <span id="sequencia">0</span></strong>
+            </div>
+        </section>
+
+
+        <!-- ÁREA DE DICAS -->
+        <section class="area-dicas">
+            <div class="titulo-dicas">
+                <span>💡 Dicas Opcionais</span>
+                <small>Custo: -20 pontos cada</small>
+            </div>
+
+            <div class="dicas">
+                <div class="dica-box">
+                    <button id="dica1" class="botao-dica">
+                        💡 DICA 1
+                        <span class="custo-dica">Revelar (-20 pontos)</span>
+                    </button>
+                    <div id="textoDica1" class="texto-dica"></div>
+                </div>
+
+                <div class="dica-box">
+                    <button id="dica2" class="botao-dica">
+                        💡 DICA 2
+                        <span class="custo-dica">Revelar (-20 pontos)</span>
+                    </button>
+                    <div id="textoDica2" class="texto-dica"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- TABULEIRO ADAPTÁVEL -->
+        <section class="tabuleiro" id="tabuleiro"></section>
+
+
+        <!-- MENSAGENS DO JOGO -->
+        <div class="mensagem" id="mensagem">
+            Digite seu primeiro palpite!
+        </div>
+
+
+        <!-- TECLADO VIRTUAL -->
+        <section class="teclado" id="teclado">
+            <div class="linha-teclado">
+                <button class="tecla" data-letra="Q">Q</button>
+                <button class="tecla" data-letra="W">W</button>
+                <button class="tecla" data-letra="E">E</button>
+                <button class="tecla" data-letra="R">R</button>
+                <button class="tecla" data-letra="T">T</button>
+                <button class="tecla" data-letra="Y">Y</button>
+                <button class="tecla" data-letra="U">U</button>
+                <button class="tecla" data-letra="I">I</button>
+                <button class="tecla" data-letra="O">O</button>
+                <button class="tecla" data-letra="P">P</button>
+            </div>
+
+            <div class="linha-teclado">
+                <button class="tecla" data-letra="A">A</button>
+                <button class="tecla" data-letra="S">S</button>
+                <button class="tecla" data-letra="D">D</button>
+                <button class="tecla" data-letra="F">F</button>
+                <button class="tecla" data-letra="G">G</button>
+                <button class="tecla" data-letra="H">H</button>
+                <button class="tecla" data-letra="J">J</button>
+                <button class="tecla" data-letra="K">K</button>
+                <button class="tecla" data-letra="L">L</button>
+            </div>
+
+            <div class="linha-teclado">
+                <button class="tecla tecla-grande" data-acao="apagar" aria-label="Apagar letra">←</button>
+                <button class="tecla" data-letra="Z">Z</button>
+                <button class="tecla" data-letra="X">X</button>
+                <button class="tecla" data-letra="C">C</button>
+                <button class="tecla" data-letra="V">V</button>
+                <button class="tecla" data-letra="B">B</button>
+                <button class="tecla" data-letra="N">N</button>
+                <button class="tecla" data-letra="M">M</button>
+                <button class="tecla tecla-grande" data-acao="enviar">ENTER</button>
+            </div>
+        </section>
+
+
+        <!-- REINICIAR RODADA -->
+        <button class="novo-jogo" id="novoJogo">
+            ↻ Novo jogo
+        </button>
+
+    </main>
+
+
+    <!-- MODAL DE RESULTADO -->
+    <div class="resultado" id="resultado">
+        <div class="resultado-caixa">
+            <button class="fechar-resultado" id="fecharResultado" aria-label="Fechar resultado">×</button>
+            <div class="resultado-icone" id="resultadoIcone">🎉</div>
+            <h2 id="resultadoTitulo">Parabéns!</h2>
+            
+            <p>Pontuação da rodada:</p>
+            <strong class="resultado-pontos" id="resultadoPontuacao">50</strong>
+            
+            <p>🔥 Melhor Sequência: <strong id="resultadoSequencia">0</strong></p>
+            
+            <button class="botao-resultado" id="novoJogoResultado">
+                Jogar Próxima Rodada
+            </button>
+        </div>
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Projeto Educativo - Fundação Casa de José Américo</p>
+        <span>Biblioteca Durmeval Trigueiro Mendes</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
